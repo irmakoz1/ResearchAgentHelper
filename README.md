@@ -1,5 +1,4 @@
-# devops_llms
-
+Initially a repo developed for devops & LLM course, however will develop further with time. A python package will come in the future with a full evaluation framework.
 ```
 
 ▄ ▄ ▄ ▄ ▄ ▄ ▄ ▄ ▄ ▄ ▄ ▄ ▄ ▄ ▄ ▄ ▄ ▄ ▄ ▄ ▄ ▄ ▄ ▄ ▄ ▄ ▄ ▄ ▄ ▄ ▄ ▄ ▄ ▄ ▄ ▄ ▄ ▄ ▄
