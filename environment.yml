@@ -1,0 +1,38 @@
+name: agentic-ai-researcher
+channels:
+  - conda-forge
+dependencies:
+  #  Core runtime
+  - python=3.11
+  - pip
+  - uvicorn
+  - pytest
+  - pytest-asyncio
+
+  #  System / tooling
+  - pyyaml
+  - jinja2
+
+  #  PDF / document handling
+  # pdflatex must be installed separately (MiKTeX or TeX Live)
+  - texlive-core # provides pdflatex (may be large)
+  - ghostscript # safer PDF handling
+
+  #  pip-only packages
+  - pip:
+      # Agent + LLM stack
+      - langchain
+      - langchain-ollama
+      - fastmcp
+      - modelcontextprotocol
+      - ollama
+
+      # Research
+      - arxiv
+      - pymupdf
+
+      # Web / infra
+      - uvicorn[standard]
+
+      # Testing
+      - pytest-cov

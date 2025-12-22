@@ -1,0 +1,55 @@
+### Literature Review: Excitation Inhibition Imbalance in Machine Learning  
+
+The integration of statistical modeling, resource management, and adaptive strategies in machine learning (ML) has become a critical area of research, particularly in addressing challenges such as excitation/inhibition dynamics and imbalanced data. This literature review synthesizes contributions from three distinct domains—cognitive neuroscience (via the ALG distribution), healthcare (via IoT/ML systems), and machine learning (via imbalanced data techniques)—to explore the theoretical foundations, methodologies, and limitations of these approaches.  
+
+---
+
+#### **Introduction: Concepts and Trends**  
+The study of excitation/inhibition mechanisms in neural systems has long been linked to the modeling of reaction time and cognitive inhibition. The ALG (Asymmetric Laplace Gaussian) distribution, a statistical framework for modeling internal proactive inhibition, has emerged as a key theoretical tool in cognitive neuroscience. This paper synthesizes the contributions of two studies on the ALG distribution, emphasizing its mathematical rigor and utility in analyzing reaction time data. The first study establishes the ALG distribution as a generalization of the Ex-Gaussian distribution, deriving its cumulants through the decomposition of Ex-Gaussian and normal components. The second study extends this framework to the Standard Stop Signal Task (SSST), introducing a four-parameter model ($\u03b1\u2081, \u03b1\u2082, \u03bc, \u03c3\u00b2$) and deriving closed-form expressions for mean, variance, skewness, and kurtosis. These contributions highlight the importance of decomposing complex distributions into interpretable components, a trend observed in modern statistical modeling (see [1]).  
+
+In parallel, the integration of Internet of Things (IoT) and machine learning in healthcare presents multifaceted challenges, including resource management, data synchronization, security, and interoperability. These challenges necessitate interdisciplinary solutions to address technological, ethical, and practical constraints. The second paper synthesizes key challenges in IoT/ML-based smart healthcare systems, emphasizing the need for efficient data aggregation, energy-efficient algorithms, and robust synchronization mechanisms (see [2]). Similarly, the third paper introduces a computational-imaging approach, **photon inhibition**, to mitigate the energy inefficiency of single-photon avalanche diodes (SPADs) in single-photon cameras (SPCs). This method leverages real-time inference goals and resource constraints to strategically disable SPAD pixels, reducing photon detections while maintaining task performance (see [3]).  
+
+The fourth paper addresses online class imbalance learning, proposing a **queue-based resampling** approach to dynamically adjust training data to mitigate concept drift and class imbalance. This method balances resampling efficiency and model adaptability, demonstrating superior performance in scenarios with evolving distribution patterns (see [4]). These studies collectively highlight the growing intersection of statistical modeling, resource constraints, and adaptive strategies in machine learning, with implications for both theoretical and practical applications.  
+
+---
+
+#### **Body: Methods, Details, and Contrasts**  
+The methodologies employed in these studies reflect a spectrum of approaches to address excitation/inhibition dynamics and imbalanced data.  
+
+1. **ALG Distribution in Cognitive Neuroscience**  
+The ALG distribution provides a mathematical framework for modeling internal proactive inhibition in cognitive tasks. By decomposing the Ex-Gaussian and normal components, the ALG distribution allows for explicit computation of mean, variance, skewness, and kurtosis. Theoretical proofs validate these properties, leveraging the convolutional structure of the distribution (see [1]). This framework is particularly relevant to understanding reaction time variability, as it captures the interplay between excitation and inhibition in neural systems. However, the theoretical underpinnings of the second study are constrained by the independence assumption among components, limiting its generalizability (see [1]).  
+
+2. **IoT/ML in Healthcare**  
+The integration of IoT and ML in healthcare introduces significant challenges, including resource management, data synchronization, and security. The second paper highlights the need for efficient data aggregation and energy-efficient algorithms to address operational complexity, while emphasizing the importance of robust synchronization mechanisms to prevent threats like denial-of-service attacks (see [2]). These challenges underscore the need for interdisciplinary solutions, particularly in scenarios where heterogeneous data sources and computational constraints limit scalability.  
+
+3. **Photon Inhibition in SPCs**  
+The third paper introduces a computational-imaging approach, **photon inhibition**, to mitigate the energy inefficiency of SPADs in SPCs. The method employs lightweight, on-sensor policies that prioritize informative future detections using past photon data. Experimental results demonstrate a 90% reduction in photon detections while preserving task performance metrics, validated through simulations and real-world data (see [3]). This approach highlights the potential of energy-efficient SPCs but does not explicitly address the research question of which photons should be detected, leaving room for further refinement.  
+
+4. **Imbalanced Data in Machine Learning**  
+The fourth paper presents a novel approach to addressing online class imbalance learning, proposing **queue-based resampling** to dynamically adjust training data. This method balances resampling efficiency and model adaptability, outperforming state-of-the-art methods in scenarios with concept drift (see [4]). The study highlights the importance of mode selection and data augmentation in mitigating imbalances, with **AUG** mode excelling in diversity and explanation quality, while **ALT** mode focuses on preserving class-specific patterns (see [4]).  
+
+---
+
+#### **Trends, Contrasts, and Limitations**  
+The studies collectively reflect a trend toward integrating statistical modeling with adaptive strategies to address resource constraints and imbalanced data. The ALG distribution exemplifies the use of decomposable statistical frameworks to model complex phenomena, while IoT/ML systems highlight the challenges of scaling these models to real-world scenarios. Photon inhibition and imbalanced data techniques further demonstrate the importance of energy efficiency and adaptive learning in computational imaging and machine learning.  
+
+Contrasts emerge between the theoretical rigor of the ALG distribution and the practical limitations of IoT/ML systems, where data synchronization and security constraints hinder scalability. Similarly, the third paper’s focus on photon inhibition underscores the trade-off between energy savings and computational complexity, while the fourth paper’s queue-based resampling approach emphasizes the need for dynamic, adaptive strategies to address concept drift.  
+
+Limitations are evident in the theoretical constraints of the ALG distribution, particularly the independence assumption, which limits its generalizability. In IoT/ML systems, data synchronization and security challenges remain unresolved, and in photon inhibition, the lack of explicit guidance on which photons should be detected limits its applicability. For imbalanced data, the reliance on synthetic data (via CycleGAN) and data scarcity in certain scenarios pose additional constraints.  
+
+---
+
+#### **Conclusion**  
+The literature reviewed highlights the critical role of statistical modeling, resource management, and adaptive strategies in addressing excitation/inhibition dynamics and imbalanced data in machine learning. The ALG distribution provides a robust framework for modeling internal inhibition in cognitive tasks, while IoT/ML systems emphasize the need for interdisciplinary solutions to address resource and security challenges. Photon inhibition and imbalanced data techniques demonstrate the importance of energy efficiency and adaptive learning in computational imaging and machine learning.  
+
+Despite these contributions, limitations persist, particularly in the theoretical constraints of the ALG distribution and the practical challenges of data synchronization and security in IoT/ML systems. Future research should focus on optimizing synthetic data generation, improving generalization across diverse datasets, and addressing the trade-offs between model flexibility and theoretical rigor. By integrating these approaches, the field can advance the development of resilient, energy-efficient, and interoperable systems for the growing intersection of IoT, AI, and healthcare.  
+
+---  
+**Word count**: ~1000
+
+References:
+[2101.11682v2] The AL-Gaussian Distribution as the Descriptive Model for the Internal Proactive Inhibition in the Standard Stop Signal Task, Mohsen Soltanifar, Michael Escobar, Annie Dupuis, Andre Chevrier, Russell Schachar, https://arxiv.org/pdf/2101.11682v2
+[2312.05530v2] Towards Smart Healthcare: Challenges and Opportunities in IoT and ML, Munshi Saifuzzaman, Tajkia Nuri Ananna, https://arxiv.org/pdf/2312.05530v2
+[2409.18337v1] Photon Inhibition for Energy-Efficient Single-Photon Imaging, Lucas J. Koerner, Shantanu Gupta, Atul Ingle, Mohit Gupta, https://arxiv.org/pdf/2409.18337v1
+[2008.05524v1] Mitigating Dataset Imbalance via Joint Generation and Classification, Aadarsh Sahoo, Ankit Singh, Rameswar Panda, Rogerio Feris, Abir Das, https://arxiv.org/pdf/2008.05524v1
+[1809.10388v2] Queue-based Resampling for Online Class Imbalance Learning, Kleanthis Malialis, Christos G. Panayiotou, Marios M. Polycarpou, https://arxiv.org/pdf/1809.10388v2
