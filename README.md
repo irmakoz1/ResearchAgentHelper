@@ -35,7 +35,6 @@ Initially a repo developed for devops & LLM course, however will develop further
   <img alt="Ollama" src="https://img.shields.io/badge/Ollama-Installed-green">
   <img alt="pdflatex" src="https://img.shields.io/badge/pdflatex-Installed-orange">
   <img alt="License" src="https://img.shields.io/badge/license-MIT-blue">
-  <img alt="Build Status" src="https://img.shields.io/badge/build-passing-brightgreen">
 </p>
 
 ## Introduction
