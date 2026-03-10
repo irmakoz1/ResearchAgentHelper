@@ -133,7 +133,7 @@ pdflatex --version
 - Be sure you are in the working directory with the virtual env or conda env.
 
 ```bash
-git clone https://github.com/f1atvoluntastua/devops_llms
+git clone https://github.com/irmakoz1/devops_llms
 ```
 
 ### Install dependencies:
